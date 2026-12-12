@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chouaib Moumni — Software Engineer, Full-Stack & AI</title>
+<meta name="description" content="Full-stack software engineer in Tunis. React, React Native, Node.js and Python products, end to end, with AI features on top.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chouaib Moumni — Software Engineer, Full-Stack & AI">
+<meta property="og:description" content="I build web, mobile and AI-powered products, end to end.">
+<meta property="og:image" content="https://chouaibmoumnii.github.io/portfolio/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#FAFAFA;--surface:#FFFFFF;--fg:#09090B;--mute:#52525B;--line:#E4E4E7;--dot:#E4E4E7;
+  --accent:#0284C7;--accent2:#7C3AED;--chip:#F4F4F5;
+  --sans:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --max:1080px;--r:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#09090B;--surface:#111114;--fg:#FAFAFA;--mute:#A1A1AA;--line:#27272A;--dot:#1F1F23;
+  --accent:#7DD3FC;--accent2:#A78BFA;--chip:#18181B}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+.skip{position:absolute;left:-999px;top:8px;background:var(--fg);color:var(--bg);padding:8px 12px;border-radius:8px;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-weight:600;text-decoration:none;letter-spacing:-.01em}
+.brand span{color:var(--mute);font-weight:400}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--mute);font-size:14px}
+nav a:hover{color:var(--fg)}
+@media (max-width:640px){nav ul{gap:14px}nav li.hide-sm{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:24px 24px;-webkit-mask-image:radial-gradient(70% 80% at 30% 40%,#000 30%,transparent 80%);mask-image:radial-gradient(70% 80% at 30% 40%,#000 30%,transparent 80%)}
+.hero::after{content:"";position:absolute;width:560px;height:560px;right:-120px;top:-160px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent2) 22%,transparent),transparent 65%);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-80px,60px)}}
+.hero .wrap{position:relative;z-index:1;padding-top:96px;padding-bottom:88px}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 18px;font-weight:650}
+.lede{font-size:clamp(17px,2.2vw,20px);color:var(--mute);max-width:640px;margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:999px;text-decoration:none;font-weight:550;font-size:15px;border:1px solid var(--line);background:var(--surface)}
+.btn:hover{border-color:var(--mute)}
+.btn.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn.primary:hover{opacity:.9}
+.meta{margin-top:28px;font:13px/1.4 var(--mono);color:var(--mute)}
+.meta .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22C55E;margin-right:8px;vertical-align:1px}
+
+/* sections */
+section{padding:88px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.025em;line-height:1.15;margin:10px 0 36px;font-weight:620}
+h3{font-size:19px;letter-spacing:-.01em;margin:0 0 6px;font-weight:600}
+p{margin:0 0 12px}
+.mute{color:var(--mute)}
+
+/* now building */
+.now{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.badge{display:inline-block;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mute);margin-bottom:14px}
+.badge.live{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.stack{font:13px/1.5 var(--mono);color:var(--mute);margin-top:12px}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.work .feature{grid-column:1/-1}
+@media (max-width:760px){.work{grid-template-columns:1fr}}
+.project{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:border-color .2s,transform .2s}
+.project:hover{border-color:var(--mute);transform:translateY(-2px)}
+.project picture img{width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;border-bottom:1px solid var(--line)}
+@media (min-width:761px){.feature{flex-direction:row;align-items:center}.feature picture{flex:1.5;min-width:0}.feature picture img{border-bottom:0;border-right:1px solid var(--line)}.feature .body{flex:1;padding:28px 32px}}
+.project .body{padding:20px 22px 22px}
+.project p{color:var(--mute);margin:0}
+.links{display:flex;gap:16px;margin-top:14px;font-size:14px;font-weight:550}
+.links span{color:var(--accent)}
+
+/* experience */
+.xp{list-style:none;margin:0;padding:0}
+.xp li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.xp li:first-child{border-top:0;padding-top:0}
+.xp .when{font:13px/1.6 var(--mono);color:var(--mute);padding-top:2px}
+.xp .org{color:var(--mute);font-weight:400}
+@media (max-width:640px){.xp li{grid-template-columns:1fr;gap:4px}}
+details{margin-top:8px;border-top:1px solid var(--line);padding-top:18px}
+summary{cursor:pointer;font-weight:550;color:var(--mute)}
+summary:hover{color:var(--fg)}
+
+/* principles + stack */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:13.5px;padding:5px 11px;border-radius:999px;background:var(--chip);border:1px solid var(--line)}
+.stackrow{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:18px 0;border-top:1px solid var(--line)}
+.stackrow:first-child{border-top:0;padding-top:0}
+.stackrow h3{font-size:15px;color:var(--mute);font-weight:500;margin:6px 0 0}
+@media (max-width:640px){.stackrow{grid-template-columns:1fr;gap:4px}}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{margin-bottom:14px}
+.contact .lede{margin:0 auto 28px}
+.contact .cta{justify-content:center}
+footer{padding:28px 0 40px;font:13px var(--mono);color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Chouaib Moumni <span>· Software Engineer</span></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li class="hide-sm"><a href="#stack">Stack</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Software Engineer · Full-Stack &amp; AI</div>
+      <h1>I build web, mobile and AI&#8209;powered products, end&nbsp;to&nbsp;end.</h1>
+      <p class="lede">I'm Chouaib, a full-stack engineer in Tunis with an engineering degree from ESPRIT. React and React Native interfaces, Node.js and Python back ends, MongoDB and SQL data — and the AI features that sit on top of them.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:chouaibmoumni10@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/chouaib-moumni">LinkedIn</a>
+        <a class="btn" href="https://github.com/Chouaibmoumnii">GitHub</a>
+      </div>
+      <p class="meta"><span class="dot" aria-hidden="true"></span>Open to full-time roles, freelance projects and startups · Tunis, Tunisia</p>
+    </div>
+  </div>
+
+  <section id="now" aria-labelledby="now-title">
+    <div class="wrap">
+      <div class="eyebrow">In progress</div>
+      <h2 id="now-title">Now building</h2>
+      <div class="now">
+        <article class="card">
+          <span class="badge">In development · founder</span>
+          <h3>POKI</h3>
+          <p class="mute">A community app where pet owners look after each other's pets — trust, compatibility between animals and a first meeting before every stay.</p>
+          <div class="stack">React Native · NestJS · MongoDB</div>
+        </article>
+        <article class="card">
+          <span class="badge">In development · client</span>
+          <h3>Barbera</h3>
+          <p class="mute">Salon and barber booking for Tunisia: a mobile app, a bilingual website (French / Arabic) and an admin for salons.</p>
+          <div class="stack">React Native · Expo · Node.js · MongoDB</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="eyebrow">Selected work</div>
+      <h2 id="work-title">Projects you can open</h2>
+      <div class="work">
+        <a class="project feature" href="https://github.com/Chouaibmoumnii/believe-permis-case-study">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/believe-permis-dark.jpg">
+            <img src="assets/believe-permis-light.jpg" alt="Believe Permis website: hero with pricing cards and a contact form" width="1200" height="720" loading="lazy">
+          </picture>
+          <div class="body">
+            <span class="badge live">Live · client work</span>
+            <h3>Believe Permis</h3>
+            <p>Website for a driving school near Paris. Static Next.js export, Lighthouse 100 on desktop, Playwright and axe accessibility tests.</p>
+            <div class="stack">Next.js · TypeScript · Tailwind CSS · Playwright</div>
+            <div class="links"><span>Case study →</span></div>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/Chouaibmoumnii/robosim-scene-manager">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/robosim-dark.jpg">
+            <img src="assets/robosim-light.jpg" alt="RoboSim 3D viewport with primitives on a grid" width="1200" height="720" loading="lazy">
+          </picture>
+          <div class="body">
+            <h3>RoboSim Scene Manager</h3>
+            <p>Compose 3D scenes for robotics simulation: live viewport, object editing, history, JSON import and export.</p>
+            <div class="stack">FastAPI · SQLAlchemy · React Three Fiber · Docker</div>
+            <div class="links"><span>Source →</span></div>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/Chouaibmoumnii/task-manager">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/task-manager-dark.jpg">
+            <img src="assets/task-manager-light.jpg" alt="Task Manager interface with a form and task cards" width="1200" height="720" loading="lazy">
+          </picture>
+          <div class="body">
+            <h3>Task Manager</h3>
+            <p>Small, strict full-stack TypeScript: TanStack Query client, Express API validated with Zod, CI on every push.</p>
+            <div class="stack">React · TanStack Query · Express · Zod</div>
+            <div class="links"><span>Source →</span></div>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/Chouaibmoumnii/campus-microservices">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/campus-microservices-dark.jpg">
+            <img src="assets/campus-microservices-light.jpg" alt="Architecture: Angular client and Keycloak, API gateway and Eureka, seven services" width="1200" height="720" loading="lazy">
+          </picture>
+          <div class="body">
+            <h3>Campus Microservices</h3>
+            <p>University platform split into Spring Cloud services behind a gateway, with Eureka discovery and Keycloak.</p>
+            <div class="stack">Spring Boot · Spring Cloud · Keycloak · MySQL · MongoDB</div>
+            <div class="links"><span>Source →</span></div>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/Chouaibmoumnii/campus-portal">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/campus-portal-dark.jpg">
+            <img src="assets/campus-portal-light.jpg" alt="Angular module map: front office, app module, role boards and feature modules" width="1200" height="720" loading="lazy">
+          </picture>
+          <div class="body">
+            <h3>Campus Portal</h3>
+            <p>Angular client for the campus platform: lazy-loaded back office, JWT interceptor, Material dialogs.</p>
+            <div class="stack">Angular · TypeScript · Angular Material</div>
+            <div class="links"><span>Source →</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="xp-title">
+    <div class="wrap">
+      <div class="eyebrow">Experience</div>
+      <h2 id="xp-title">Where I've worked</h2>
+      <ol class="xp">
+        <li>
+          <div class="when">Aug 2026 — now</div>
+          <div><h3>Founder <span class="org">· POKI</span></h3><p class="mute">Building a community pet-care app where owners and hosts help each other. React Native app, NestJS API, MongoDB.</p></div>
+        </li>
+        <li>
+          <div class="when">Feb 2025 — Sep 2025</div>
+          <div><h3>Full-Stack Developer <span class="org">· Millesima Technologies</span></h3><p class="mute">Event management and live-streaming platform on the MERN stack. Built the AI module — event recommendations, engagement prediction, insights for organisers — plus live chat, polls and Q&amp;A with AI-assisted moderation. Docker and CI/CD.</p></div>
+        </li>
+        <li>
+          <div class="when">Jul 2024 — Sep 2024</div>
+          <div><h3>Full-Stack Developer, intern <span class="org">· T.A.S</span></h3><p class="mute">Spring Boot and Angular application with a Web3 layer for tournament governance and on-chain result verification. Machine-learning models for match-outcome prediction and player analytics; deployed on Microsoft Azure.</p></div>
+        </li>
+      </ol>
+      <details>
+        <summary>Earlier internships</summary>
+        <ol class="xp" style="margin-top:18px">
+          <li>
+            <div class="when">Feb 2022 — Jun 2022</div>
+            <div><h3>Web Developer, intern <span class="org">· Axelites</span></h3><p class="mute">Blockchain-based campus finance platform for 5,000+ students: Solidity smart contracts, wallet authentication, React / Next.js front end, Node.js API and Sanity CMS.</p></div>
+          </li>
+          <li>
+            <div class="when">Jul 2021 — Sep 2021</div>
+            <div><h3>Android Developer, intern <span class="org">· Looyas</span></h3><p class="mute">Fitness-tracking Android app in Java with SQLite and a calorie-calculation API.</p></div>
+          </li>
+          <li>
+            <div class="when">Jul 2020 — Sep 2020</div>
+            <div><h3>Web Developer, intern <span class="org">· Xtensus</span></h3><p class="mute">E-commerce site for computer hardware: JavaScript, Bootstrap, PHP and MySQL.</p></div>
+          </li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <section id="principles" aria-labelledby="pr-title">
+    <div class="wrap">
+      <div class="eyebrow">How I work</div>
+      <h2 id="pr-title">Four rules I ship by</h2>
+      <div class="grid2">
+        <div class="card"><h3>A feature ships with its API</h3><p class="mute">A screen that calls nothing is not done. I demonstrate the whole path, interface to database.</p></div>
+        <div class="card"><h3>Every state is designed</h3><p class="mute">Loading, empty, error and offline get the same care as the happy path.</p></div>
+        <div class="card"><h3>Measure, don't guess</h3><p class="mute">Tests, Lighthouse and accessibility audits decide when something is finished.</p></div>
+        <div class="card"><h3>Secrets live in the environment</h3><p class="mute">Never in the code, never in git.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" aria-labelledby="stack-title">
+    <div class="wrap">
+      <div class="eyebrow">Stack</div>
+      <h2 id="stack-title">Tools I use</h2>
+      <div class="stackrow"><h3>Frontend</h3><div class="chips"><span>React</span><span>Next.js</span><span>Angular</span><span>TypeScript</span><span>Tailwind CSS</span><span>React Three Fiber</span></div></div>
+      <div class="stackrow"><h3>Mobile</h3><div class="chips"><span>React Native</span><span>Expo</span><span>Flutter</span><span>Android (Java)</span></div></div>
+      <div class="stackrow"><h3>Backend</h3><div class="chips"><span>Node.js</span><span>Express</span><span>NestJS</span><span>FastAPI</span><span>Django</span><span>Flask</span><span>Spring Boot</span><span>Laravel</span><span>Symfony</span></div></div>
+      <div class="stackrow"><h3>AI / ML</h3><div class="chips"><span>Python</span><span>TensorFlow</span><span>Machine learning</span><span>NLP</span><span>LLM APIs</span></div></div>
+      <div class="stackrow"><h3>Data</h3><div class="chips"><span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span><span>Supabase</span><span>SQLAlchemy</span><span>Mongoose</span></div></div>
+      <div class="stackrow"><h3>Cloud &amp; DevOps</h3><div class="chips"><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>Jenkins</span><span>Azure</span><span>Vercel</span><span>Netlify</span></div></div>
+      <div class="stackrow"><h3>Testing</h3><div class="chips"><span>Jest</span><span>Cypress</span><span>Playwright</span><span>pytest</span></div></div>
+      <div class="stackrow"><h3>Web3</h3><div class="chips"><span>Solidity</span><span>Ethereum</span><span>ethers.js</span><span>IPFS</span><span>Hedera</span></div></div>
+    </div>
+  </section>
+
+  <section id="education" aria-labelledby="edu-title">
+    <div class="wrap">
+      <div class="eyebrow">Education</div>
+      <h2 id="edu-title">Background</h2>
+      <div class="grid2">
+        <div class="card"><h3>Engineering degree, Full-Stack Development</h3><p class="mute">ESPRIT, Tunis · 2022 — 2025</p></div>
+        <div class="card"><h3>Certifications</h3><p class="mute">Microsoft Azure Fundamentals<br>Hedera Certification Program (Dar Blockchain)</p></div>
+        <div class="card"><h3>Languages</h3><p class="mute">Arabic · French (professional) · English (professional) · Spanish (intermediate)</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="eyebrow">Contact</div>
+      <h2 id="contact-title">Let's build something</h2>
+      <p class="lede">Full-time roles, freelance projects and startup collaborations.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:chouaibmoumni10@gmail.com">chouaibmoumni10@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/chouaib-moumni">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Chouaib Moumni</span><span>Hand-written HTML &amp; CSS · no tracking</span></div>
+</footer>
+</body>
+</html>
